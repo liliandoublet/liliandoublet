@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  🔭 Open to <b>Data Scientist, AI Engineer </b> roles.
+  🔭 Open to <b> Analytics Engineer, Data Scientist, AI Engineer </b> roles.
 </p>
 
 ---
