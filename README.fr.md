@@ -106,9 +106,6 @@ Projet de fin d'études (DBAN, Rennes School of Business, 2026) : fine-tuning de
 
 - **[datascience-toolbox](https://github.com/liliandoublet/data-science-toolbox)** : boîte à outils data science de référence, 14 notebooks d'exercices et leurs solutions couvrant l'apprentissage supervisé, non supervisé, le NLP, la vision par ordinateur, les systèmes de recommandation et le renforcement. Construit avec uv, ruff, scikit-learn, LightGBM, PyTorch, Jupyter.
 
-- **[moliere](https://github.com/liliandoublet/moliere)** : assistant d'écriture français local et conforme au RGPD, disponible en deux versions : l'une propulsée par un LLM, l'autre par le moteur à base de règles Grammalecte.
-
-
 ---
 
 ### 📫 Me contacter
