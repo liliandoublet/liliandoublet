@@ -24,7 +24,7 @@
 
 <p align="center">
   <b>Data & AI professional based in Paris.</b><br>
-  I bridge deep technical work (French NLP, ML, RAG) and business-facing analytics (SQL, Power BI, forecasting), turning data into decisions clients can act on.
+  I bridge technical work (French NLP, ML, RAG) and business-facing analytics (SQL, Power BI, forecasting), turning data into decisions clients can act on.
 </p>
 
 <p align="center">
@@ -65,21 +65,21 @@ Graduating project (DBAN, Rennes School of Business, 2026): fine-tuning CamemBER
 ---
 ### 🛠️ Tech stack
 
-**Languages**: Python, SQL, DAX
+- **Languages**: Python, SQL, DAX
 
-**Data analysis**: pandas, NumPy, exploratory data analysis (EDA), statistical analysis, KPI design, A/B testing, data storytelling, Excel
+- **Data analysis**: pandas, NumPy, exploratory data analysis (EDA), statistical analysis, KPI design, A/B testing, data storytelling, Excel
 
-**Data viz / BI**: Power BI (star schema modeling, DAX measures), Streamlit, Matplotlib, Plotly, Seaborn
+- **Data viz / BI**: Power BI (star schema modeling, DAX measures), Streamlit, Matplotlib, Plotly, Seaborn
 
-**ML / NLP**: scikit-learn, Hugging Face Transformers (CamemBERT), time series forecasting (ARIMA, SARIMA, LSTM)
+- **ML / NLP**: scikit-learn, Hugging Face Transformers (CamemBERT), time series forecasting (ARIMA, SARIMA, LSTM)
 
-**GenAI / LLM**: Retrieval-Augmented Generation (RAG), LangGraph, Anthropic Claude API, Gemini API, Mistral API, ChromaDB, Ollama
+- **GenAI / LLM**: Retrieval-Augmented Generation (RAG), LangGraph, Anthropic Claude API, Gemini API, Mistral API, ChromaDB, Ollama
 
-**Databases**: PostgreSQL, VerticaPy
+- **Databases**: PostgreSQL, VerticaPy
 
-**Cloud / Infra**: AWS (Lambda, S3, EventBridge), Docker, FastAPI
+- **Cloud / Infra**: AWS (Lambda, S3, EventBridge), Docker, FastAPI
 
-**MLOps / tooling**: MLflow, Git, GitHub Actions (CI), pytest, pre-commit, ruff, uv
+- **MLOps / tooling**: MLflow, Git, GitHub Actions (CI), pytest, pre-commit, ruff, uv
 
 ---
 
