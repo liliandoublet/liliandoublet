@@ -101,7 +101,7 @@ Graduating project (DBAN, Rennes School of Business, 2026): fine-tuning CamemBER
 ---
 ---
 
-### 🚧 Work in progress
+###  Work in progress
 
 - **[health-data-platform](https://github.com/liliandoublet/health-data-platform)**: End-to-end healthcare data platform on synthetic patient data (Synthea): dbt pipelines, Snowflake/BigQuery warehousing, Kafka streaming, Airflow orchestration on Kubernetes.
 
