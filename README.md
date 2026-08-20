@@ -28,12 +28,12 @@
 </p>
 
 <p align="center">
-  🔭 Open to <b> Analytics Engineer, Data Scientist, AI Engineer </b> roles.
+   Open to <b> Analytics Engineer, Data Scientist, AI Engineer </b> roles.
 </p>
 
 ---
 
-### About Me 🚀
+### About Me 
 
 👨‍💻 Passionate about Data Analytics & Science & AI
 
@@ -43,7 +43,7 @@
 
 ---
 
-### 🎓 Master's Thesis
+###  Master's Thesis
 
 <p>
   <a href="https://github.com/liliandoublet/liliandoublet/blob/main/Doublet_Lilian_Thesis_Political_NLP.pdf"><img src="https://img.shields.io/badge/Master's_Thesis-Political_Analysis_using_NLP_%26_LLMs-8A2BE2?logo=adobeacrobatreader&logoColor=white" alt="Master's Thesis PDF"></a>
@@ -53,7 +53,7 @@ Graduating project (DBAN, Rennes School of Business, 2026): fine-tuning CamemBER
 
 ---
 
-## My Experiences 👀
+## My Experiences 
 
 - [Data Analyst for Crédit Mutuel Alliance Fédérale (Internship)](https://www.creditmutuel.fr/fr/alliancefederale.html)
 - [Data Analyst for Capsanté Ambulances (Freelance)](https://www.capsanteambulances.fr/)
@@ -63,7 +63,7 @@ Graduating project (DBAN, Rennes School of Business, 2026): fine-tuning CamemBER
 </p>
   
 ---
-### 🛠️ Tech stack
+###  Tech stack
 
 - **Languages**: Python, SQL, DAX
 
@@ -83,7 +83,7 @@ Graduating project (DBAN, Rennes School of Business, 2026): fine-tuning CamemBER
 
 ---
 
-### 📌 Featured projects
+###  Featured projects
 
 - **[askmydocs](https://github.com/liliandoublet/askmydocs)**: RAG assistant for querying your own documents. Built with ChromaDB, the Gemini API and a Streamlit / Docker stack, with an evaluation harness measuring hit rate   and keyword recall.
 
