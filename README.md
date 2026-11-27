@@ -23,8 +23,8 @@
 ---
 
 <p align="center">
-  <b>Data & AI professional based in Paris.</b><br>
-  I bridge technical work (French NLP, ML, RAG) and business-facing analytics (SQL, Power BI, forecasting), turning data into decisions clients can act on.
+  <b>AI Engineer in Paris.</b><br>
+  I bridge technical work (French NLP, ML, RAG) and business-facing analytics (SQL, Power BI, forecasting, Low-code), turning data into decisions clients can act on.
 </p>
 
 <p align="center">
