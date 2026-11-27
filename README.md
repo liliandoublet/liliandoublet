@@ -28,18 +28,16 @@
 </p>
 
 <p align="center">
-   Open to <b> Analytics Engineer, Data Scientist, AI Engineer </b> roles.
+   Working curently at <b> Vinci Energies Information System </b>.
 </p>
 
 ---
 
 ### About Me 
 
-👨‍💻 Passionate about Data Analytics & Science & AI
+👨‍💻 Passionate about AI, Vibe Coding and create daily apps.
 
 🧑‍🎓 Lifelong learner, always curious and autonomous
-
-🧩 Problem solver at heart, always chasing the next challenge
 
 ---
 
