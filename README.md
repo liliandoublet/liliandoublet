@@ -95,8 +95,6 @@ Graduating project (DBAN, Rennes School of Business, 2026): fine-tuning CamemBER
 
 - **[newflights](https://github.com/liliandoublet/newflights)**: Airfare optimization app. React / TypeScript / Vite frontend, FastAPI backend.
 
-- **[walmart-sales-forecasting](https://github.com/liliandoublet/walmart-sales-forecasting)**: Sales forecasting dashboard in Power BI. Star schema, DAX measures and SARIMA forecasting reaching 2.22% MAPE, designed to support business decision-making.
-
 
 ---
 ---
